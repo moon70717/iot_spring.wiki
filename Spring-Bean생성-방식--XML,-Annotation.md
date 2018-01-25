@@ -1,4 +1,4 @@
-# Annotation
+> # Annotation
 ## @Component
 * Annotation 방식을 사용할때는 사용할 클래스의 이름위에 @Component를 입력하여 환경설정과 관련된 클래스임을 명시시켜준다
 * component-scan, annotation-config, annotation-driven 이 3가지 방식으로 읽어올수있고 현재 사용한건 scan
@@ -20,7 +20,7 @@
 * 이렇게 2개로 사용할 범위를 지정할수 있다.
 
 엄밀히 말하면 어노테이션은 @붙이고 쓰는것들을 말하는거
-# XML
+> # XML
 * <bean id="developer" class="com.iot.spring.dev.Developer"></bean>
 * 이런 형식으로 각각의 bean을 읽어온다.
 ## property
