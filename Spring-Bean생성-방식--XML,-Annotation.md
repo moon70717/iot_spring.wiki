@@ -7,6 +7,11 @@ component-scan, annotation-config, annotation-driven 이 3가지 방식으로 �
 <context:component-scan base-package="path"/>
 이 형식으로 읽어오며 path 밑에있는 모든 것들을 읽어온다.
 
+### filter
+<context:exclude-filter type="annotation" expression=""/>
+<context:include-filter type="annotation" expression=""/>
+이렇게 2개로 사용할 범위를 지정할수 있다.
+
 
 # XML
 <bean id="developer" class="com.iot.spring.dev.Developer"></bean>
