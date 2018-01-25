@@ -3,7 +3,7 @@
 * Annotation 방식을 사용할때는 사용할 클래스의 이름위에 @Component를 입력하여 환경설정과 관련된 클래스임을 명시시켜준다
 * component-scan, annotation-config, annotation-driven 이 3가지 방식으로 읽어올수있고 현재 사용한건 scan
 * @Component("id")이런식으로 id를 지정할수도 있다.
-* id를 지정한 다음에는 getBean("id")로 해당하는 클래스를 가져올수있다
+* id를 지정한 다음에는 getBean("id")로 해당되는것을 가져올수있다
 
 ### context:component-scan
 * <context:component-scan base-package="path"/>
