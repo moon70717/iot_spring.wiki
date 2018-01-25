@@ -12,7 +12,8 @@
 ## context:component-scan
 * <context:component-scan base-package="path"/>
 * 이 형식으로 읽어오며 path 밑에있는 모든 것들을 읽어온다.
-
+1. Component는 보통 DTO에 사용함
+2. 3.1이후에는  @Named를 사용하는 추세
 ## filter
 * <context:exclude-filter type="annotation" expression=""/>
 * <context:include-filter type="annotation" expression=""/>
