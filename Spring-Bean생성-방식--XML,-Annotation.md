@@ -13,7 +13,7 @@
 * <context:include-filter type="annotation" expression=""/>
 * 이렇게 2개로 사용할 범위를 지정할수 있다.
 
-
+엄밀히 말하면 어노테이션은 @붙이고 쓰는것들을 말하는거
 # XML
 * <bean id="developer" class="com.iot.spring.dev.Developer"></bean>
 * 이런 형식으로 각각의 bean을 읽어온다.
