@@ -4,7 +4,11 @@
 * component-scan, annotation-config, annotation-driven 이 3가지 방식으로 읽어올수있고 현재 사용한건 scan
 * @Component("id")이런식으로 id를 지정할수도 있다.
 * id를 지정한 다음에는 getBean("id")로 해당되는것을 가져올수있다
-
+## 태그들
+*@Autowired
+해당되는 타입의 값들 자동연결(배열일시 자동으로 넣어줌)
+*@Qualifier("aaa")
+해당되는 타입이 중복될시(배열이 아닐때) 원하는 이름 지정
 ### context:component-scan
 * <context:component-scan base-package="path"/>
 * 이 형식으로 읽어오며 path 밑에있는 모든 것들을 읽어온다.
