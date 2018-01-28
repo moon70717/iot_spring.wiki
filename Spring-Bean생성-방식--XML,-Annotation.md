@@ -21,7 +21,7 @@
 
 엄밀히 말하면 어노테이션은 @붙이고 쓰는것들을 말하는거
 > # XML
-* <bean id="developer" class="com.iot.spring.dev.Developer"></bean>
+*  <bean id="developer" class="com.iot.spring.dev.Developer"></bean>
 * 이런 형식으로 각각의 bean을 읽어온다.
 ## property
 * bean에 값을 입력해 줄려면 property를 이용하여 set 클래스의 이름을 name=""으로 넣어주면 된다
