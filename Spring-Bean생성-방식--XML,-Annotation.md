@@ -27,7 +27,7 @@
 * bean에 값을 입력해 줄려면 property를 이용하여 set 클래스의 이름을 name=""으로 넣어주면 된다
 * 예)
 bean id="one" class="com.iot.spring.two.First">
-		property name="no" value="68">
+		property name="name1" value="68">
 		</property
 	</bean
 *  setName1(String nana){
