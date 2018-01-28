@@ -25,11 +25,18 @@
 * 이런 형식으로 각각의 bean을 읽어온다.
 ## property
 * bean에 값을 입력해 줄려면 property를 이용하여 set 클래스의 이름을 name=""으로 넣어주면 된다
-* 예) 
+* 예)
+bean id="one" class="com.iot.spring.two.First">
+		property name="no" value="68">
+		</property
+	</bean
+*  
 setName1(String nana){
 this.nana=nana;
 }
 * 이럴 경우에는 name="name1"으로 넣어주면 된다
+* 값을 직접 넣을때는 value=""로
+* 딴 bean을 참조하여 넣을떄는 ref=""로 하여야 된다
 ## constructor-arg
 * 생성자가 존재할 경우에는 constructor-arg를 사용해주면 된다.
 * <constructor-arg ref="value"/>형식으로 넣어주면 되며 다른 bean 파일을 참조할수있다.
