@@ -30,8 +30,7 @@ bean id="one" class="com.iot.spring.two.First">
 		property name="no" value="68">
 		</property
 	</bean
-*  
-setName1(String nana){
+*  setName1(String nana){
 this.nana=nana;
 }
 * 이럴 경우에는 name="name1"으로 넣어주면 된다
